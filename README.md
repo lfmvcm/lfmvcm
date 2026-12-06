@@ -1,0 +1,48 @@
+# Hola, soy Luis Felipe Muñoz Valenzuela 👋
+
+**Software & Integrations Engineer | ERP (SAP B1, Odoo), Backend, Datos/SQL, Automatización & IA Aplicada**  
+📍 Santiago, Chile · +10 años liderando y construyendo integraciones empresariales, plataformas transaccionales y cumplimiento tributario (SII / DTE / LCE).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-luis--felipe--valenzuela-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-felipe-valenzuela/)
+[![Email](https://img.shields.io/badge/Email-Luis.munozsd%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Luis.munozsd@gmail.com)
+[![Red Hat](https://img.shields.io/badge/Certified-Red%20Hat%20RH124%20v9.3-EE0000?style=flat-square&logo=redhat&logoColor=white)](#formación-y-certificaciones)
+
+---
+
+## Enfoque Técnico (Perfil Híbrido)
+
+Trabajo en la intersección entre **ingeniería de software, datos y operación de negocio**, diseñando soluciones confiables desde el levantamiento hasta producción:
+
+- **Backend & Integraciones ERP/SII:** APIs REST / Web Services, interoperabilidad multi-ERP (**SAP Business One, Odoo, QAD, Softland**), flujos `XML / JSON / CSV` y normativa tributaria chilena (**DTE, LCE, SII**).
+- **Datos & Bases de Datos:** Modelamiento relacional, optimización de consultas y conciliación en **PostgreSQL, Microsoft SQL Server (T-SQL) y SAP HANA**.
+- **Automatización, Infraestructura & IA Aplicada:** Flujos automatizados, **Model Context Protocol (MCP)**, agentes con LLMs, **Docker**, CI/CD y administración **Linux Red Hat**.
+
+---
+
+## Stack Tecnológico
+
+| Área | Tecnologías |
+| :--- | :--- |
+| **Lenguajes** | `Python` · `TypeScript` · `JavaScript` · `SQL (T-SQL / PostgreSQL / HANA)` · `Go (fundamentos)` · `Bash` |
+| **Backend & Web** | `FastAPI` · `Node.js` · `Next.js` · `React` · `Tailwind CSS` · `REST / OpenAPI` · `SOAP` |
+| **Datos & Reporting** | `PostgreSQL` · `SQL Server` · `SAP HANA` · `MongoDB` · `Pandas` · `Power Query` · `Jasper / Crystal Reports` |
+| **ERPs & Dominio** | `SAP Business One (DTW / FEX)` · `Odoo` · `QAD` · `GetOne` · `Normativa SII (DTE / LCE)` |
+| **IA, Automatización & DevOps** | `MCP (Model Context Protocol)` · `LLM APIs (Gemini / Claude / OpenAI)` · `Playwright` · `Docker` · `Red Hat Linux` · `GitHub Actions` |
+
+---
+
+## Proyectos Destacados
+
+| Proyecto | Descripción | Stack |
+| :--- | :--- | :--- |
+| **[RevResol](https://github.com/lfmvcm/RevResol)** | Monitor automatizado de resoluciones normativas del SII de Chile y nómina histórica LCE con extracción de PDFs, búsqueda multi-año, alertas SMTP/Toast y CI en GitHub Actions. | `Python` `pypdf` `pytest` `ruff` `GitHub Actions` |
+| **LCE Conector** *(Privado / Caso de Estudio)* | Aplicación de escritorio MVC para transformación ETL (Excel/CSV/TXT) a Libros Contables Electrónicos de ancho fijo, validación de RUT módulo 11 e integración WS-REST. | `Python` `Flet` `Pandas` `REST` `Inno Setup` |
+| **Próximamente** | **SII-MCP Copilot** (Servidor MCP + FastAPI sobre resoluciones del SII) y **Plataforma de Conciliación Financiera & Benchmark SQL** (TS/Next.js + PostgreSQL + Docker). | `FastAPI` `MCP` `TypeScript` `PostgreSQL` `Docker` |
+
+---
+
+## Formación y Certificaciones
+
+- **Ingeniería en Informática** — Instituto Profesional San Sebastián *(En curso)*
+- **Programación Computacional** — Instituto Profesional CIISA *(Titulado)*
+- **Red Hat System Administration I (RH124 v9.3)** — Certificación Oficial Internacional
