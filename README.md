@@ -3,6 +3,7 @@
 **Software & Integrations Engineer | ERP (SAP B1, Odoo), Backend, Datos/SQL, Automatización & IA Aplicada**  
 📍 Santiago, Chile · +10 años liderando y construyendo integraciones empresariales, plataformas transaccionales y cumplimiento tributario (SII / DTE / LCE).
 
+[![Portafolio Web](https://img.shields.io/badge/Portafolio%20Web-lfmvcm.github.io-14B8A6?style=flat-square&logo=vercel&logoColor=white)](https://lfmvcm.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-luis--felipe--valenzuela-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-felipe-valenzuela/)
 [![Email](https://img.shields.io/badge/Email-Luis.munozsd%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Luis.munozsd@gmail.com)
 [![Red Hat](https://img.shields.io/badge/Certified-Red%20Hat%20RH124%20v9.3-EE0000?style=flat-square&logo=redhat&logoColor=white)](#formación-y-certificaciones)
