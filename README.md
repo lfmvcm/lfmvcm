@@ -39,8 +39,8 @@ Trabajo en la intersección entre **ingeniería de software, datos y operación 
 | **[RevResol](https://github.com/lfmvcm/RevResol)** | Monitor automatizado de resoluciones normativas del SII de Chile y nómina histórica LCE con extracción de PDFs, búsqueda multi-año, alertas SMTP/Toast y CI en GitHub Actions. | `Python` `pypdf` `pytest` `ruff` `GitHub Actions` |
 | **[SII-MCP Copilot](https://github.com/lfmvcm/sii-mcp-copilot)** | Servidor oficial MCP v2 + API FastAPI sobre índices de RevResol con búsqueda SQLite FTS5 (BM25), validador fiscal DTE XML/RUT módulo 11, análisis de impacto IA y Docker. | `Python` `FastAPI` `MCP v2` `SQLite FTS5` `Docker` |
 | **[Portafolio Web](https://lfmvcm.github.io)** | Portafolio interactivo con selector de enfoque híbrido (`?focus=...`), diagramas de arquitectura SVG y CV imprimible. | `Next.js` `TypeScript` `Tailwind CSS` `GitHub Pages` |
+| **[FinReconciler & Benchmark SQL](https://github.com/lfmvcm/fin-reconciler-sql)** | Motor de conciliación bancaria (5 etapas + tolerancia CLP), liquidador de factoring y caso de tuning SQL (`EXPLAIN ANALYZE`, CTEs, Window Functions e índices parciales en PostgreSQL 16). | `Node.js` `TypeScript` `PostgreSQL` `Vitest` `Docker` |
 | **LCE Conector** *(Privado / Caso de Estudio)* | Aplicación de escritorio MVC para transformación ETL (Excel/CSV/TXT) a Libros Contables Electrónicos de ancho fijo, validación de RUT módulo 11 e integración WS-REST. | `Python` `Flet` `Pandas` `REST` `Inno Setup` |
-| **Próximamente** | **FinReconciler & Benchmark SQL** (Conciliación bancaria/factoring + tuning `EXPLAIN ANALYZE` en PostgreSQL + Node/TS + Next.js + Docker). | `Node.js` `TypeScript` `PostgreSQL` `Next.js` `Docker` |
 
 ---
 
